@@ -29,6 +29,11 @@ ${links.join("\n")}
     </nav>`;
 }
 
+function playBadge(app, locale, label) {
+  const language = locale.split("-")[0];
+  return `          <a class="play-badge" href="${playUrl(app)}"><img src="/assets/google-play/${language}.png" width="192" height="74" alt="${escapeHtml(label)}"></a>`;
+}
+
 function renderLocalizedPage(slug, app, locale) {
   const copy = translations[locale];
   const page = copy[slug];
@@ -57,7 +62,7 @@ function renderLocalizedPage(slug, app, locale) {
         <p>${escapeHtml(answer)}</p>
       </div>`);
   const youtube = slug === "ringgit-today"
-    ? '\n          <a class="button" href="https://www.youtube.com/@ldedevapps">LDE Dev · YouTube <span class="arrow" aria-hidden="true"></span></a>'
+    ? '\n          <a class="button" href="https://www.youtube.com/@ldedevapps">LDE Dev - YouTube <span class="arrow" aria-hidden="true"></span></a>'
     : "";
 
   return `<!doctype html>
@@ -100,7 +105,7 @@ ${languageNav(slug, locale, copy.languages)}
       <div>
         <h1 id="app-title">${app.name}</h1>
         <div class="actions">
-          <a class="button button-primary" href="${store}">${escapeHtml(copy.install)} <span class="arrow" aria-hidden="true"></span></a>${youtube}
+${playBadge(app, locale, copy.install)}${youtube}
         </div>
         <div class="section-jumps">
           <a href="#exchange-rate-questions">${escapeHtml(copy.questions)}</a>
@@ -148,6 +153,7 @@ for (const [slug, app] of Object.entries(apps)) {
   const englishFile = `..${appPath(slug)}index.html`;
   await replaceGeneratedBlock(englishFile, "app-alternates", alternates(slug));
   await replaceGeneratedBlock(englishFile, "app-languages", languageNav(slug, "en", "Language"));
+  await replaceGeneratedBlock(englishFile, "play-badge", playBadge(app, "en", "Get it on Google Play"));
   for (const locale of translatedTags) {
     const path = appPath(slug, locale);
     const directory = new URL(`..${path}`, import.meta.url);

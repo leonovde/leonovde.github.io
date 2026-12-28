@@ -19,11 +19,11 @@ export const apps = {
     aliases: /\b(?:myr|ringgit|malaysia)\b|\brm(?=\b|\d)|রিঙ্গি[তট]|রিংগি[তট]|रिङ्गिट|रिंगिट/iu,
     descriptions: {
       en: "Track Malaysian ringgit (MYR) exchange rates, convert currencies in both directions, and see your chosen rate in an Android home-screen widget.",
-      "bn-BD": "মালয়েশিয়ান রিঙ্গিতের (MYR) বিনিময় হার দেখুন, দুই দিকেই মুদ্রা রূপান্তর করুন এবং অ্যান্ড্রয়েডের হোম স্ক্রিনের উইজেটে পছন্দের হারটি রাখুন।",
-      id: "Pantau kurs ringgit Malaysia (MYR), konversi mata uang dua arah, dan lihat kurs pilihan di widget layar utama Android.",
-      ms: "Semak kadar pertukaran ringgit Malaysia (MYR), tukar mata wang dalam kedua-dua arah dan lihat kadar pilihan pada widget skrin utama Android.",
-      ne: "मलेसियाली रिङ्गिट (MYR) को विनिमय दर हेर्नुहोस्, दुवै दिशामा मुद्रा रूपान्तरण गर्नुहोस् र एन्ड्रोइडको होम स्क्रिन विजेटमा आफूले रोजेको दर राख्नुहोस्।",
-      vi: "Theo dõi tỷ giá ringgit Malaysia (MYR), quy đổi tiền tệ hai chiều và xem tỷ giá đã chọn trên tiện ích màn hình chính Android.",
+      "bn-BD": "মালয়েশিয়ান রিঙ্গিতের (MYR) বিনিময় হার দেখুন। রিঙ্গিত থেকে বাংলাদেশি টাকায় (BDT) বা টাকা থেকে রিঙ্গিতে হিসাব করুন। অ্যান্ড্রয়েড উইজেটে পছন্দের হার দেখুন।",
+      id: "Cek kurs ringgit Malaysia (MYR) ke rupiah (IDR) atau sebaliknya. Gunakan konverter mata uang dan pantau kurs pilihan di widget layar utama Android.",
+      ms: "Semak kadar pertukaran ringgit Malaysia (MYR) dan dolar Singapura (SGD). Kira nilai dalam kedua-dua mata wang dan pantau kadar pada widget Android.",
+      ne: "मलेसियाली रिङ्गिट (MYR) को विनिमय दर हेर्नुहोस्। रिङ्गिटलाई नेपाली रुपैयाँ (NPR) मा वा उल्टो हिसाब गर्नुहोस्। एन्ड्रोइड विजेटमा आफूले रोजेको दर हेर्नुहोस्।",
+      vi: "Tra cứu tỷ giá ringgit Malaysia (MYR), quy đổi giữa ringgit và đồng Việt Nam (VND) và xem tỷ giá trên tiện ích màn hình chính Android.",
     },
   },
   "sgd-today": {
@@ -35,11 +35,11 @@ export const apps = {
     aliases: /\b(?:sgd|singapore|singapura)\b|\bS\$|সিঙ্গাপুর|सिङ्गापुर|सिंगापुर/iu,
     descriptions: {
       en: "Track Singapore dollar (SGD) exchange rates, convert currencies in both directions, and see your chosen rate in an Android home-screen widget.",
-      "bn-BD": "সিঙ্গাপুর ডলারের (SGD) বিনিময় হার দেখুন, দুই দিকেই মুদ্রা রূপান্তর করুন এবং অ্যান্ড্রয়েডের হোম স্ক্রিনের উইজেটে পছন্দের হারটি রাখুন।",
-      id: "Pantau kurs dolar Singapura (SGD), konversi mata uang dua arah, dan lihat kurs pilihan di widget layar utama Android.",
-      ms: "Semak kadar pertukaran dolar Singapura (SGD), tukar mata wang dalam kedua-dua arah dan lihat kadar pilihan pada widget skrin utama Android.",
-      ne: "सिङ्गापुर डलर (SGD) को विनिमय दर हेर्नुहोस्, दुवै दिशामा मुद्रा रूपान्तरण गर्नुहोस् र एन्ड्रोइडको होम स्क्रिन विजेटमा आफूले रोजेको दर राख्नुहोस्।",
-      vi: "Theo dõi tỷ giá đô la Singapore (SGD), quy đổi tiền tệ hai chiều và xem tỷ giá đã chọn trên tiện ích màn hình chính Android.",
+      "bn-BD": "সিঙ্গাপুর ডলারের (SGD) বিনিময় হার দেখুন। সিঙ্গাপুর ডলার থেকে বাংলাদেশি টাকায় (BDT) বা টাকা থেকে ডলারে হিসাব করুন। অ্যান্ড্রয়েড উইজেটে পছন্দের হার দেখুন।",
+      id: "Cek kurs dolar Singapura (SGD) ke rupiah (IDR) atau sebaliknya. Gunakan konverter mata uang dan pantau kurs pilihan di widget layar utama Android.",
+      ms: "Semak kadar pertukaran dolar Singapura (SGD) dan ringgit Malaysia (MYR). Kira nilai dalam kedua-dua mata wang dan pantau kadar pada widget Android.",
+      ne: "सिङ्गापुर डलर (SGD) को विनिमय दर हेर्नुहोस्। सिङ्गापुर डलर र मलेसियाली रिङ्गिट (MYR) बीच रकम रूपान्तरण गर्नुहोस् र एन्ड्रोइड विजेटमा दर हेर्नुहोस्।",
+      vi: "Tra cứu tỷ giá đô la Singapore (SGD), quy đổi giữa đô la Singapore và đô la Mỹ (USD) và xem tỷ giá trên tiện ích màn hình chính Android.",
     },
   },
 };

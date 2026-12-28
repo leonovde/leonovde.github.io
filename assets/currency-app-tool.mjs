@@ -48,7 +48,7 @@ export function createCurrencyAppTool(pageLanguage) {
           name: app.name,
           baseCurrency: app.baseCurrency,
           description: app.descriptions[locale],
-          appInterfaceLanguages: Object.keys(locales),
+          websiteLanguages: Object.keys(locales),
           websiteUrl: siteOrigin + appPath(id, locale),
           googlePlayUrl: playUrl(app),
         })),

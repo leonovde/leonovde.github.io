@@ -22,7 +22,7 @@ test("routes free-text app searches in all six locales", () => {
     const [app] = result.apps;
     assert.equal(new URL(app.websiteUrl).pathname.split("/")[2], id);
     assert.equal(app.googlePlayUrl, `https://play.google.com/store/apps/details?id=com.leonov_dev.${id.replace("-", "")}`);
-    assert.deepEqual(app.appInterfaceLanguages, Object.keys(locales));
+    assert.deepEqual(app.websiteLanguages, Object.keys(locales));
   }
 });
 

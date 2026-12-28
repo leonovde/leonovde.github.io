@@ -13,20 +13,20 @@ export const translations = {
     privacy: "গোপনীয়তা নীতি",
     english: "ইংরেজি",
     "ringgit-today": {
-      title: "Ringgit Today – অ্যান্ড্রয়েডে MYR বিনিময় হার ও মুদ্রা কনভার্টার",
+      title: "Ringgit Today - অ্যান্ড্রয়েডে MYR বিনিময় হার ও মুদ্রা কনভার্টার",
       details: [
-        "ব্যাংক নেগারা মালয়েশিয়া ও ইউরোপীয় কেন্দ্রীয় ব্যাংকের রেফারেন্স হার দেখুন। মালয়েশিয়ার মানি চেঞ্জারদের সম্ভাব্য কেনা ও বেচার হারের আনুমানিক হিসাবও দেখতে পাবেন।",
+        "ব্যাংক নেগারা মালয়েশিয়া ও ইউরোপীয় কেন্দ্রীয় ব্যাংকের রেফারেন্স হার দেখুন। মালয়েশিয়ার মানি চেঞ্জারদের আনুমানিক ক্রয় ও বিক্রয় হারও দেখতে পাবেন।",
         "বাংলাদেশি টাকা (BDT), ইন্দোনেশিয়ান রুপিয়া (IDR), সিঙ্গাপুর ডলার (SGD), মার্কিন ডলার (USD), ইউরো (EUR), ভারতীয় রুপি (INR) ও অন্যান্য মুদ্রার সঙ্গে MYR রূপান্তর করুন। রিঙ্গিতে সোনা (XAU) ও রুপার (XAG) রেফারেন্স দামও দেখুন।",
       ],
       faq: [
-        ["১০০,০০০ ইন্দোনেশিয়ান রুপিয়া কীভাবে মালয়েশিয়ান রিঙ্গিতে রূপান্তর করব?", "কনভার্টারে IDR বেছে নিয়ে রুপিয়ার ঘরে ১০০,০০০ লিখুন। কোনো সারণিতে প্রতি ১০০ IDR-এর বিপরীতে MYR হার দেওয়া থাকলে সেই মান ১,০০০ দিয়ে গুণ করুন।"],
+        ["১০০ মালয়েশিয়ান রিঙ্গিত কত বাংলাদেশি টাকা?", "কনভার্টারে বাংলাদেশি টাকা (BDT) বেছে নিন। রিঙ্গিতের (MYR) ঘরে ১০০ লিখলে রেফারেন্স হার অনুযায়ী টাকার পরিমাণ দেখাবে।"],
         ["মানি চেঞ্জারের হার অ্যাপের চেয়ে আলাদা কেন?", "মানি চেঞ্জার নিজের কেনা ও বেচার হার ঠিক করে এবং ফি নিতে পারে। অ্যাপের আনুমানিক হার রেফারেন্স হারের সঙ্গে মার্জিন ধরে হিসাব করা হয়। নগদ বদলানোর আগে হাতে কত পাবেন তা মিলিয়ে নিন।"],
         ["অ্যান্ড্রয়েডে রিঙ্গিতের হার দেখার উইজেট কীভাবে যোগ করব?", "হোম স্ক্রিনের উইজেট তালিকা খুলুন, Ringgit Today উইজেট যোগ করুন, তারপর MYR-এর বিপরীতে যে মুদ্রাটি দেখতে চান সেটি বেছে নিন।"],
       ],
       reference: "ব্যাংক নেগারা মালয়েশিয়ার বিনিময় হারের সারণি",
     },
     "sgd-today": {
-      title: "SGD Today – অ্যান্ড্রয়েডে SGD বিনিময় হার ও মুদ্রা কনভার্টার",
+      title: "SGD Today - অ্যান্ড্রয়েডে SGD বিনিময় হার ও মুদ্রা কনভার্টার",
       details: [
         "সিঙ্গাপুর ডলারকে মালয়েশিয়ান রিঙ্গিত (MYR), মার্কিন ডলার (USD), জাপানি ইয়েন (JPY), থাই বাত (THB), চীনা ইউয়ান (CNY), ইন্দোনেশিয়ান রুপিয়া (IDR), ভারতীয় রুপি (INR), বাংলাদেশি টাকা (BDT) ও ফিলিপাইনি পেসোতে (PHP) রূপান্তর করুন।",
         "নাম বা কোড দিয়ে মুদ্রা খুঁজুন, পছন্দের মুদ্রা সংরক্ষণ করুন এবং SGD-তে সোনা (XAU) ও রুপার (XAG) রেফারেন্স দাম দেখুন। হারের বিবরণে উৎস ও তারিখ থাকে।",
@@ -34,7 +34,7 @@ export const translations = {
       ],
       faq: [
         ["সিঙ্গাপুর ডলারের সর্বশেষ হার কোথায় দেখব?", "MYR, USD বা JPY-এর মতো একটি মুদ্রা বেছে নিন এবং হারের বিবরণে উৎস ও তারিখ দেখুন। উৎসভেদে তারিখ আলাদা হতে পারে।"],
-        ["১ সিঙ্গাপুর ডলার কত মালয়েশিয়ান রিঙ্গিত?", "কনভার্টারে MYR বেছে নিন এবং সিঙ্গাপুর ডলারের ঘরে ১ লিখুন। ফলাফলে অ্যাপের রেফারেন্স হার অনুযায়ী MYR পরিমাণ দেখাবে।"],
+        ["১ সিঙ্গাপুর ডলার কত বাংলাদেশি টাকা?", "কনভার্টারে বাংলাদেশি টাকা (BDT) বেছে নিয়ে সিঙ্গাপুর ডলারের (SGD) ঘরে ১ লিখুন। রেফারেন্স হার অনুযায়ী টাকার পরিমাণ দেখাবে।"],
         ["মার্কিন ডলার কীভাবে সিঙ্গাপুর ডলারে রূপান্তর করব?", "USD বেছে নিয়ে মার্কিন ডলারের ঘরে পরিমাণ লিখুন। ফলাফল SGD-তে দেখাবে। উল্টো দিকে রূপান্তরের জন্য SGD-এর ঘরে পরিমাণ লিখুন।"],
         ["আমার ব্যাংকের হার আলাদা কেন?", "ব্যাংকের নিজস্ব মার্জিন ও ফি থাকতে পারে। ১%, ২% ও ৩% মার্জিনের উদাহরণ দেখে বুঝতে পারবেন মার্জিন বদলালে রূপান্তরের ফল কীভাবে বদলায়।"],
         ["অ্যান্ড্রয়েডে SGD-এর হার দেখার উইজেট কীভাবে যোগ করব?", "হোম স্ক্রিনের উইজেট তালিকা থেকে SGD Today যোগ করুন এবং SGD-এর বিপরীতে দেখার জন্য MYR বা USD-এর মতো একটি মুদ্রা বেছে নিন।"],
@@ -56,9 +56,9 @@ export const translations = {
     privacy: "Kebijakan Privasi",
     english: "bahasa Inggris",
     "ringgit-today": {
-      title: "Ringgit Today – Kurs MYR dan Konverter Mata Uang Android",
+      title: "Ringgit Today - Kurs MYR dan Konverter Mata Uang Android",
       details: [
-        "Lihat kurs acuan dari Bank Negara Malaysia dan Bank Sentral Eropa, serta perkiraan kurs beli dan jual di penukaran uang di Malaysia.",
+        "Lihat kurs acuan dari Bank Negara Malaysia dan Bank Sentral Eropa, serta perkiraan kurs beli dan jual di gerai penukaran uang Malaysia.",
         "Konversi MYR dengan rupiah Indonesia (IDR), dolar Singapura (SGD), dolar AS (USD), euro (EUR), rupee India (INR), taka Bangladesh (BDT), dan mata uang lainnya. Lihat juga harga acuan emas (XAU) dan perak (XAG) dalam ringgit.",
       ],
       faq: [
@@ -69,7 +69,7 @@ export const translations = {
       reference: "Tabel kurs Bank Negara Malaysia",
     },
     "sgd-today": {
-      title: "SGD Today – Kurs SGD dan Konverter Mata Uang Android",
+      title: "SGD Today - Kurs SGD dan Konverter Mata Uang Android",
       details: [
         "Konversi dolar Singapura dengan ringgit Malaysia (MYR), dolar AS (USD), yen Jepang (JPY), baht Thailand (THB), yuan Tiongkok (CNY), rupiah Indonesia (IDR), rupee India (INR), taka Bangladesh (BDT), atau peso Filipina (PHP).",
         "Cari mata uang berdasarkan nama atau kode, simpan favorit, dan lihat harga acuan emas (XAU) dan perak (XAG) dalam SGD. Setiap kurs acuan mencantumkan sumber dan tanggalnya.",
@@ -77,7 +77,7 @@ export const translations = {
       ],
       faq: [
         ["Di mana saya bisa melihat kurs dolar Singapura terbaru?", "Pilih mata uang seperti MYR, USD, atau JPY dan lihat sumber serta tanggal di rincian kurs. Tanggal dapat berbeda menurut sumber."],
-        ["Berapa ringgit Malaysia untuk 1 dolar Singapura?", "Pilih MYR, lalu masukkan 1 di kolom dolar Singapura. Hasil MYR mengikuti kurs acuan terakhir yang tersedia di aplikasi."],
+        ["1 dolar Singapura berapa rupiah?", "Pilih rupiah Indonesia (IDR), lalu masukkan 1 di kolom SGD. Nilai dalam rupiah dihitung berdasarkan kurs acuan yang tersedia di aplikasi."],
         ["Bagaimana cara mengonversi dolar AS ke dolar Singapura?", "Pilih USD dan masukkan jumlah di kolom dolar AS. Hasilnya akan muncul dalam SGD. Masukkan jumlah di kolom SGD untuk konversi sebaliknya."],
         ["Mengapa kurs yang ditawarkan bank saya berbeda?", "Bank dan tempat penukaran uang dapat menerapkan margin dan biaya sendiri. Contoh margin 1%, 2%, dan 3% menunjukkan pengaruhnya terhadap hasil konversi."],
         ["Bagaimana cara menambahkan widget kurs SGD di Android?", "Tambahkan widget SGD Today dari pemilih widget di layar utama, lalu pilih mata uang seperti MYR atau USD untuk ditampilkan terhadap SGD."],
@@ -99,20 +99,20 @@ export const translations = {
     privacy: "Dasar Privasi",
     english: "bahasa Inggeris",
     "ringgit-today": {
-      title: "Ringgit Today – Kadar MYR dan Penukar Mata Wang Android",
+      title: "Ringgit Today - Kadar Tukaran MYR dan Penukar Mata Wang",
       details: [
         "Semak kadar rujukan daripada Bank Negara Malaysia dan Bank Pusat Eropah, serta anggaran kadar beli dan jual di pengurup wang di Malaysia.",
         "Tukar MYR dengan dolar Singapura (SGD), rupiah Indonesia (IDR), dolar AS (USD), euro (EUR), rupee India (INR), taka Bangladesh (BDT) dan mata wang lain. Semak juga harga rujukan emas (XAU) dan perak (XAG) dalam ringgit.",
       ],
       faq: [
-        ["Bagaimanakah cara menukar 100,000 rupiah Indonesia kepada ringgit Malaysia?", "Pilih IDR dalam penukar dan masukkan 100,000 dalam ruangan rupiah. Jika jadual menyatakan nilai MYR bagi setiap 100 IDR, darabkan nilai itu dengan 1,000."],
+        ["Berapakah nilai 100 dolar Singapura dalam ringgit Malaysia?", "Pilih dolar Singapura (SGD) dalam penukar mata wang. Masukkan 100 dalam ruangan SGD untuk melihat nilainya dalam ringgit Malaysia (MYR) berdasarkan kadar rujukan."],
         ["Mengapakah kadar pengurup wang berbeza daripada kadar dalam aplikasi?", "Pengurup wang menetapkan kadar beli dan jual sendiri dan mungkin mengenakan fi. Anggaran dalam aplikasi mengambil kira margin pada kadar rujukan. Bandingkan jumlah bersih yang akan diterima sebelum menukar wang tunai."],
         ["Bagaimanakah cara menambah widget kadar ringgit pada Android?", "Buka pemilih widget pada skrin utama, tambah widget Ringgit Today dan pilih mata wang yang hendak dipaparkan berbanding MYR."],
       ],
       reference: "Jadual kadar pertukaran Bank Negara Malaysia",
     },
     "sgd-today": {
-      title: "SGD Today – Kadar SGD dan Penukar Mata Wang Android",
+      title: "SGD Today - Kadar Tukaran SGD dan Penukar Mata Wang",
       details: [
         "Tukar dolar Singapura dengan ringgit Malaysia (MYR), dolar AS (USD), yen Jepun (JPY), baht Thai (THB), yuan China (CNY), rupiah Indonesia (IDR), rupee India (INR), taka Bangladesh (BDT) atau peso Filipina (PHP).",
         "Cari mata wang mengikut nama atau kod, simpan kegemaran dan semak harga rujukan emas (XAU) dan perak (XAG) dalam SGD. Setiap kadar rujukan memaparkan sumber dan tarikhnya.",
@@ -142,20 +142,20 @@ export const translations = {
     privacy: "गोपनीयता नीति",
     english: "अङ्ग्रेजी",
     "ringgit-today": {
-      title: "Ringgit Today – एन्ड्रोइडका लागि MYR विनिमय दर र मुद्रा रूपान्तरण",
+      title: "Ringgit Today - एन्ड्रोइडका लागि MYR विनिमय दर र मुद्रा रूपान्तरण",
       details: [
         "बैंक नेगारा मलेसिया र युरोपेली केन्द्रीय बैंकका सन्दर्भ दरहरू हेर्नुहोस्। मलेसियाका मुद्रा सटही केन्द्रका अनुमानित खरिद र बिक्री दरहरू पनि हेर्न सक्नुहुन्छ।",
         "MYR र नेपाली रुपैयाँ (NPR), इन्डोनेसियाली रुपिया (IDR), सिङ्गापुर डलर (SGD), अमेरिकी डलर (USD), युरो (EUR), भारतीय रुपैयाँ (INR), बङ्गलादेशी टाका (BDT) लगायतका मुद्राबीच रूपान्तरण गर्नुहोस्। सुन (XAU) र चाँदी (XAG) को सन्दर्भ मूल्य पनि रिङ्गिटमा हेर्नुहोस्।",
       ],
       faq: [
-        ["१,००,००० इन्डोनेसियाली रुपियालाई मलेसियाली रिङ्गिटमा कसरी रूपान्तरण गर्ने?", "रूपान्तरण स्क्रिनमा IDR छानेर रुपियाको बाकसमा १,००,००० लेख्नुहोस्। तालिकामा प्रति १०० IDR का लागि MYR मूल्य दिइएको छ भने त्यसलाई १,००० ले गुणन गर्नुहोस्।"],
+        ["१०० मलेसियाली रिङ्गिट बराबर कति नेपाली रुपैयाँ हुन्छ?", "नेपाली रुपैयाँ (NPR) छान्नुहोस् र रिङ्गिट (MYR) को बाकसमा १०० लेख्नुहोस्। एपले सन्दर्भ दरअनुसार नेपाली रुपैयाँमा रकम देखाउँछ।"],
         ["मुद्रा सटही केन्द्रको दर एपको दरभन्दा किन फरक हुन्छ?", "सटही केन्द्रले आफ्नै खरिद र बिक्री दर तोक्छ र शुल्क पनि लिन सक्छ। एपको अनुमानित दरमा सन्दर्भ दरमा लाग्ने मार्जिन समावेश हुन्छ। नगद साट्नुअघि अन्तिम रकम तुलना गर्नुहोस्।"],
         ["एन्ड्रोइडमा रिङ्गिटको विनिमय दर देखाउने विजेट कसरी थप्ने?", "होम स्क्रिनको विजेट सूचीबाट Ringgit Today थप्नुहोस् र MYR सँग तुलना गर्न चाहेको मुद्रा छान्नुहोस्।"],
       ],
       reference: "बैंक नेगारा मलेसियाको विनिमय दर तालिका",
     },
     "sgd-today": {
-      title: "SGD Today – एन्ड्रोइडका लागि SGD विनिमय दर र मुद्रा रूपान्तरण",
+      title: "SGD Today - एन्ड्रोइडका लागि SGD विनिमय दर र मुद्रा रूपान्तरण",
       details: [
         "सिङ्गापुर डलर र मलेसियाली रिङ्गिट (MYR), अमेरिकी डलर (USD), जापानी येन (JPY), थाई बाट (THB), चिनियाँ युआन (CNY), इन्डोनेसियाली रुपिया (IDR), भारतीय रुपैयाँ (INR), बङ्गलादेशी टाका (BDT) वा फिलिपिन्सको पेसो (PHP) बीच रूपान्तरण गर्नुहोस्।",
         "नाम वा कोडबाट मुद्रा खोज्नुहोस्, मनपर्ने मुद्रा सुरक्षित गर्नुहोस् र सुन (XAU) तथा चाँदी (XAG) को सन्दर्भ मूल्य SGD मा हेर्नुहोस्। हरेक सन्दर्भ दरमा स्रोत र मिति देखिन्छ।",
@@ -185,20 +185,20 @@ export const translations = {
     privacy: "Chính sách quyền riêng tư",
     english: "tiếng Anh",
     "ringgit-today": {
-      title: "Ringgit Today – Tỷ giá MYR và quy đổi tiền tệ trên Android",
+      title: "Ringgit Today - Tỷ giá MYR và quy đổi tiền tệ trên Android",
       details: [
-        "Xem tỷ giá tham chiếu từ Ngân hàng Negara Malaysia và Ngân hàng Trung ương châu Âu, cùng tỷ giá mua và bán ước tính tại các điểm đổi ngoại tệ ở Malaysia.",
+        "Xem tỷ giá tham chiếu từ Ngân hàng Trung ương Malaysia (Bank Negara Malaysia) và Ngân hàng Trung ương châu Âu, cùng tỷ giá mua và bán ước tính tại các điểm đổi ngoại tệ ở Malaysia.",
         "Quy đổi giữa MYR và đồng Việt Nam (VND), đô la Singapore (SGD), rupiah Indonesia (IDR), đô la Mỹ (USD), euro (EUR), rupee Ấn Độ (INR), taka Bangladesh (BDT) và các loại tiền tệ khác. Bạn cũng có thể xem giá tham chiếu của vàng (XAU) và bạc (XAG) bằng ringgit.",
       ],
       faq: [
-        ["Làm sao để đổi 100.000 rupiah Indonesia sang ringgit Malaysia?", "Chọn IDR trong công cụ quy đổi rồi nhập 100.000 vào ô rupiah. Nếu bảng niêm yết số MYR cho mỗi 100 IDR, hãy nhân số đó với 1.000."],
+        ["100 ringgit Malaysia bằng bao nhiêu tiền Việt?", "Chọn đồng Việt Nam (VND) trong công cụ quy đổi rồi nhập 100 vào ô MYR. Ứng dụng sẽ hiển thị số tiền bằng đồng Việt Nam theo tỷ giá tham chiếu."],
         ["Vì sao tỷ giá tại điểm đổi ngoại tệ khác với tỷ giá trong ứng dụng?", "Mỗi điểm đổi ngoại tệ tự đặt giá mua và giá bán, đồng thời có thể thu phí. Ứng dụng ước tính giá bằng cách áp dụng biên độ vào tỷ giá tham chiếu. Hãy so sánh số tiền thực nhận trước khi đổi tiền mặt."],
         ["Làm sao để thêm tiện ích tỷ giá ringgit trên Android?", "Mở danh sách tiện ích trên màn hình chính, thêm tiện ích Ringgit Today rồi chọn loại tiền muốn hiển thị so với MYR."],
       ],
-      reference: "Bảng tỷ giá của Ngân hàng Negara Malaysia",
+      reference: "Bảng tỷ giá của Ngân hàng Trung ương Malaysia (Bank Negara Malaysia)",
     },
     "sgd-today": {
-      title: "SGD Today – Tỷ giá SGD và quy đổi tiền tệ trên Android",
+      title: "SGD Today - Tỷ giá SGD và quy đổi tiền tệ trên Android",
       details: [
         "Quy đổi đô la Singapore với ringgit Malaysia (MYR), đô la Mỹ (USD), yên Nhật (JPY), baht Thái (THB), nhân dân tệ (CNY), rupiah Indonesia (IDR), rupee Ấn Độ (INR), taka Bangladesh (BDT) hoặc peso Philippines (PHP).",
         "Tìm tiền tệ theo tên hoặc mã, lưu các loại tiền yêu thích và xem giá tham chiếu của vàng (XAU) và bạc (XAG) bằng SGD. Mỗi tỷ giá tham chiếu đều hiển thị nguồn và ngày công bố.",

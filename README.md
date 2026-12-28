@@ -28,3 +28,7 @@ The English app pages are the default. Bengali, Indonesian, Malay, Nepali and Vi
 For a local preview, run `python3 -m http.server 8000` from the repository root. A browser that exposes `document.modelContext` registers the read-only `find_currency_app` tool on the homepage, catalogue and app pages. Test with a WebMCP-enabled Chromium build on localhost. The tool takes optional currency codes, a preferred tracker base, a query and a reply language. The app pages, links and language switcher work without WebMCP.
 
 Run `node --test scripts/currency-app-tool.test.mjs` to check routing and localization.
+
+The app pages use unmodified Google Play badges downloaded from https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png (replace en in the filename with the language code). Keep the original proportions and clear space when updating the badges. See [Google Play badge guidelines](https://partnermarketinghub.withgoogle.com/brands/google-play/google-play/lockups-icons-badges/).
+
+Run `node --test scripts/*.test.mjs` after regeneration to check the published HTML, store destinations and language links.
